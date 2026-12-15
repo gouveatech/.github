@@ -41,37 +41,41 @@ Nosso trabalho começa pela compreensão do problema, da operação real e das p
 
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td width="270" valign="middle">
       <a href="https://github.com/gouveatech/liberta">
-        <img src="https://raw.githubusercontent.com/gouveatech/.github/main/profile/assets/card-liberta.png" alt="LIBERTA" width="100%">
+        <img src="https://raw.githubusercontent.com/gouveatech/.github/main/profile/assets/card-liberta.png" alt="LIBERTA" width="260">
       </a>
-      <br><br>
+    </td>
+    <td valign="top">
       <strong><a href="https://github.com/gouveatech/liberta">LIBERTA</a></strong><br>
       Aplicativo Android gratuito e sem anúncios que cria uma barreira DNS local e voluntária contra sites de apostas no próprio aparelho, sem cadastro ou rastreamento.<br><br>
-      <code>Kotlin</code> · <code>Android 7.0+</code> · <code>v1.0.0</code><br>
-      Licença: PolyForm Noncommercial 1.0.0<br>
+      <code>Kotlin</code> · <code>Android 7.0+</code> · <code>v1.0.0</code> · Licença: PolyForm Noncommercial 1.0.0<br>
       <a href="https://github.com/gouveatech/liberta">Repositório</a> · <a href="https://gouveatech.dev.br/liberta/">Página oficial</a>
     </td>
-    <td width="33%" valign="top">
+  </tr>
+  <tr>
+    <td width="270" valign="middle">
       <a href="https://github.com/gouveatech/gouveatech-code-audit">
-        <img src="https://raw.githubusercontent.com/gouveatech/.github/main/profile/assets/card-code-audit.png" alt="GouveaTech Code Audit" width="100%">
+        <img src="https://raw.githubusercontent.com/gouveatech/.github/main/profile/assets/card-code-audit.png" alt="GouveaTech Code Audit" width="260">
       </a>
-      <br><br>
+    </td>
+    <td valign="top">
       <strong><a href="https://github.com/gouveatech/gouveatech-code-audit">GouveaTech Code Audit</a></strong><br>
       Auditor offline de código-fonte e metadados Git para caracteres Unicode invisíveis, controles bidirecionais (Trojan Source), homóglifos e artefatos de texto de IA.<br><br>
-      <code>Python 3.9–3.14</code> · <code>Sem deps</code> · <code>v1.1.0</code><br>
-      Licença: MIT · GitHub Actions CI<br>
+      <code>Python 3.9–3.14</code> · <code>Sem dependências</code> · <code>v1.1.0</code> · Licença: MIT · GitHub Actions CI<br>
       <a href="https://github.com/gouveatech/gouveatech-code-audit">Repositório</a> · <a href="https://github.com/gouveatech/gouveatech-code-audit/releases/latest">Última versão</a>
     </td>
-    <td width="33%" valign="top">
+  </tr>
+  <tr>
+    <td width="270" valign="middle">
       <a href="https://github.com/gouveatech/gouveatech-security-framework">
-        <img src="https://raw.githubusercontent.com/gouveatech/.github/main/profile/assets/card-security-framework.png" alt="GouveaTech Security Framework" width="100%">
+        <img src="https://raw.githubusercontent.com/gouveatech/.github/main/profile/assets/card-security-framework.png" alt="GouveaTech Security Framework" width="260">
       </a>
-      <br><br>
+    </td>
+    <td valign="top">
       <strong><a href="https://github.com/gouveatech/gouveatech-security-framework">GouveaTech Security Framework</a></strong><br>
       Framework determinístico *local-first* (GTSF) para revisão de segurança autorizada, análise estática, execução isolada em sandbox e integração CI/CD.<br><br>
-      <code>Python 3.11+</code> · <code>Local-first</code> · <code>v0.2.0</code><br>
-      Licença: MIT · GitHub Actions CI<br>
+      <code>Python 3.11+</code> · <code>Local-first</code> · <code>v0.2.0</code> · Licença: MIT · GitHub Actions CI<br>
       <a href="https://github.com/gouveatech/gouveatech-security-framework">Repositório</a> · <a href="https://github.com/gouveatech/gouveatech-security-framework/releases/latest">Última versão</a>
     </td>
   </tr>
@@ -83,11 +87,11 @@ Nosso trabalho começa pela compreensão do problema, da operação real e das p
 
 > As soluções abaixo são **produtos comerciais proprietários** mantidos em repositórios privados. Seu código-fonte não é disponibilizado publicamente no GitHub.
 
-| Produto | Categoria | Descrição | Link oficial |
-|---|---|---|---|
-| **GT Agency** | Plataforma SaaS | Gestão multiempresa para agências de marketing, publicidade e comunicação — CRM, projetos, calendário editorial, aprovações de clientes e financeiro. | [gtagency.com.br](https://gtagency.com.br/) |
-| **KAFLOW** | Plataforma SaaS | Gestão da produção, das entregas e do financeiro desenvolvida para laboratórios de prótese dentária. | [kaflowsystem.com.br](https://kaflowsystem.com.br/) |
-| **GouveaTech QR Studio Pro** | Desktop & Mobile (`v2.0.0`) | Software comercial para Windows e Android com 11 tipos de QR Code (Pix, SEPA, vCard), geração em lote, exportação PNG/SVG/PDF, biblioteca local e leitor via webcam, em licença permanente sem mensalidades. | [gouveatech.dev.br/qr-studio-pro](https://gouveatech.dev.br/qr-studio-pro/) |
+| Produto | Descrição | Link oficial |
+|---|---|---|
+| **GT Agency**<br><sub>Plataforma SaaS</sub> | Gestão multiempresa para agências de marketing, publicidade e comunicação — CRM, projetos, calendário editorial, aprovações de clientes e financeiro. | [gtagency.com.br](https://gtagency.com.br/) |
+| **KAFLOW**<br><sub>Plataforma SaaS</sub> | Gestão da produção, das entregas e do financeiro desenvolvida para laboratórios de prótese dentária. | [kaflowsystem.com.br](https://kaflowsystem.com.br/) |
+| **GouveaTech QR Studio Pro**<br><sub>Desktop &amp; Mobile (`v2.0.0`)</sub> | Software comercial para Windows e Android com 11 tipos de QR Code (Pix, SEPA, vCard), geração em lote, exportação PNG/SVG/PDF, biblioteca local e leitor via webcam, em licença permanente sem mensalidades. | [gouveatech.dev.br/qr-studio-pro](https://gouveatech.dev.br/qr-studio-pro/) |
 
 ---
 
@@ -95,10 +99,10 @@ Nosso trabalho começa pela compreensão do problema, da operação real e das p
 
 Os instaladores públicos e checksums oficiais dos aplicativos gratuitos da GouveaTech ficam centralizados no **[Catálogo Oficial de Downloads](https://github.com/angelogouvea-lab/gouveatech-downloads)**:
 
-| Aplicativo | Plataformas e versões publicadas | Detalhes | Acesso |
-|---|---|---|---|
-| **GouveaTech QR Studio (Gratuito)** | Windows `1.0.2` (`.exe`) · Android `1.0.1` (`.apk`) | Crie, leia e exporte QR Codes em PNG com processamento local e sem cadastro (release `v1.0.0`, verificação SHA-256). | [Catálogo de Downloads](https://github.com/angelogouvea-lab/gouveatech-downloads) · [Página do produto](https://gouveatech.dev.br/qr-studio/) |
-| **LIBERTA** | Android `1.0.0` (`.apk` + `SHA256SUMS`) | Barreira DNS local e voluntária contra sites de apostas para Android 7.0+ (`PolyForm Noncommercial 1.0.0`). | [Releases no GitHub](https://github.com/gouveatech/liberta/releases/tag/v1.0.0) · [Página oficial](https://gouveatech.dev.br/liberta/) |
+| Aplicativo | Versões publicadas e detalhes | Acesso |
+|---|---|---|
+| **GouveaTech QR Studio (Gratuito)** | Windows `1.0.2` (`.exe`) · Android `1.0.1` (`.apk`) — Crie, leia e exporte QR Codes em PNG com processamento local e sem cadastro (release `v1.0.0`, verificação SHA-256). | [Catálogo de Downloads](https://github.com/angelogouvea-lab/gouveatech-downloads) · [Página do produto](https://gouveatech.dev.br/qr-studio/) |
+| **LIBERTA** | Android `1.0.0` (`.apk` + `SHA256SUMS`) — Barreira DNS local e voluntária contra sites de apostas para Android 7.0+ (`PolyForm Noncommercial 1.0.0`). | [Releases no GitHub](https://github.com/gouveatech/liberta/releases/tag/v1.0.0) · [Página oficial](https://gouveatech.dev.br/liberta/) |
 
 ---
 

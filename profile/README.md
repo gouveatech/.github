@@ -41,37 +41,41 @@ Our work starts by understanding the problem, the real operation, and the people
 
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td width="270" valign="middle">
       <a href="https://github.com/gouveatech/liberta">
-        <img src="https://raw.githubusercontent.com/gouveatech/.github/main/profile/assets/card-liberta.png" alt="LIBERTA" width="100%">
+        <img src="https://raw.githubusercontent.com/gouveatech/.github/main/profile/assets/card-liberta.png" alt="LIBERTA" width="260">
       </a>
-      <br><br>
+    </td>
+    <td valign="top">
       <strong><a href="https://github.com/gouveatech/liberta">LIBERTA</a></strong><br>
       Free, ad-free Android app that applies a voluntary local DNS barrier against gambling websites directly on the device, with no account or tracking.<br><br>
-      <code>Kotlin</code> · <code>Android 7.0+</code> · <code>v1.0.0</code><br>
-      License: PolyForm Noncommercial 1.0.0<br>
+      <code>Kotlin</code> · <code>Android 7.0+</code> · <code>v1.0.0</code> · License: PolyForm Noncommercial 1.0.0<br>
       <a href="https://github.com/gouveatech/liberta">Repository</a> · <a href="https://gouveatech.dev.br/liberta/">Official page</a>
     </td>
-    <td width="33%" valign="top">
+  </tr>
+  <tr>
+    <td width="270" valign="middle">
       <a href="https://github.com/gouveatech/gouveatech-code-audit">
-        <img src="https://raw.githubusercontent.com/gouveatech/.github/main/profile/assets/card-code-audit.png" alt="GouveaTech Code Audit" width="100%">
+        <img src="https://raw.githubusercontent.com/gouveatech/.github/main/profile/assets/card-code-audit.png" alt="GouveaTech Code Audit" width="260">
       </a>
-      <br><br>
+    </td>
+    <td valign="top">
       <strong><a href="https://github.com/gouveatech/gouveatech-code-audit">GouveaTech Code Audit</a></strong><br>
       Offline source-code and Git metadata auditor for invisible Unicode characters, bidirectional controls (Trojan Source), homoglyphs, and AI text artifacts.<br><br>
-      <code>Python 3.9–3.14</code> · <code>Zero deps</code> · <code>v1.1.0</code><br>
-      License: MIT · GitHub Actions CI<br>
+      <code>Python 3.9–3.14</code> · <code>Zero dependencies</code> · <code>v1.1.0</code> · License: MIT · GitHub Actions CI<br>
       <a href="https://github.com/gouveatech/gouveatech-code-audit">Repository</a> · <a href="https://github.com/gouveatech/gouveatech-code-audit/releases/latest">Latest release</a>
     </td>
-    <td width="33%" valign="top">
+  </tr>
+  <tr>
+    <td width="270" valign="middle">
       <a href="https://github.com/gouveatech/gouveatech-security-framework">
-        <img src="https://raw.githubusercontent.com/gouveatech/.github/main/profile/assets/card-security-framework.png" alt="GouveaTech Security Framework" width="100%">
+        <img src="https://raw.githubusercontent.com/gouveatech/.github/main/profile/assets/card-security-framework.png" alt="GouveaTech Security Framework" width="260">
       </a>
-      <br><br>
+    </td>
+    <td valign="top">
       <strong><a href="https://github.com/gouveatech/gouveatech-security-framework">GouveaTech Security Framework</a></strong><br>
       Local-first deterministic security review framework (GTSF) for authorized testing, static analysis, isolated sandboxes, and CI/CD integration.<br><br>
-      <code>Python 3.11+</code> · <code>Local-first</code> · <code>v0.2.0</code><br>
-      License: MIT · GitHub Actions CI<br>
+      <code>Python 3.11+</code> · <code>Local-first</code> · <code>v0.2.0</code> · License: MIT · GitHub Actions CI<br>
       <a href="https://github.com/gouveatech/gouveatech-security-framework">Repository</a> · <a href="https://github.com/gouveatech/gouveatech-security-framework/releases/latest">Latest release</a>
     </td>
   </tr>
@@ -83,11 +87,11 @@ Our work starts by understanding the problem, the real operation, and the people
 
 > The solutions below are **proprietary commercial products** maintained in private repositories. Source code is not published on GitHub.
 
-| Product | Category | Summary | Official Link |
-|---|---|---|---|
-| **GT Agency** | SaaS Platform | Multi-tenant management platform for marketing, advertising, and communication agencies — covering CRM, projects, editorial calendar, client approvals, and finance. | [gtagency.com.br](https://gtagency.com.br/) |
-| **KAFLOW** | SaaS Platform | Production, delivery, and financial management platform built specifically for dental prosthetics laboratories. | [kaflowsystem.com.br](https://kaflowsystem.com.br/) |
-| **GouveaTech QR Studio Pro** | Desktop & Mobile (`v2.0.0`) | Commercial Windows & Android QR Code suite (Pix, SEPA, vCard, batch generation, PNG/SVG/PDF export, local library, webcam reader) with perpetual licensing and no subscription. | [gouveatech.dev.br/qr-studio-pro](https://gouveatech.dev.br/qr-studio-pro/) |
+| Product | Description | Official Link |
+|---|---|---|
+| **GT Agency**<br><sub>SaaS Platform</sub> | Multi-tenant management platform for marketing, advertising, and communication agencies — covering CRM, projects, editorial calendar, client approvals, and finance. | [gtagency.com.br](https://gtagency.com.br/) |
+| **KAFLOW**<br><sub>SaaS Platform</sub> | Production, delivery, and financial management platform built specifically for dental prosthetics laboratories. | [kaflowsystem.com.br](https://kaflowsystem.com.br/) |
+| **GouveaTech QR Studio Pro**<br><sub>Desktop &amp; Mobile (`v2.0.0`)</sub> | Commercial Windows &amp; Android QR Code suite (Pix, SEPA, vCard, batch generation, PNG/SVG/PDF export, local library, webcam reader) with perpetual licensing and no subscription. | [gouveatech.dev.br/qr-studio-pro](https://gouveatech.dev.br/qr-studio-pro/) |
 
 ---
 
@@ -95,10 +99,10 @@ Our work starts by understanding the problem, the real operation, and the people
 
 Public installers and official release checksums for GouveaTech free applications are published in the **[GouveaTech Downloads Catalog](https://github.com/angelogouvea-lab/gouveatech-downloads)**:
 
-| Application | Platforms & Published Versions | Notes | Access |
-|---|---|---|---|
-| **GouveaTech QR Studio (Free)** | Windows `1.0.2` (`.exe`) · Android `1.0.1` (`.apk`) | Create, read, and export QR Codes locally in PNG without registration (`v1.0.0` release, SHA-256 verified). | [Downloads Catalog](https://github.com/angelogouvea-lab/gouveatech-downloads) · [Product page](https://gouveatech.dev.br/qr-studio/) |
-| **LIBERTA** | Android `1.0.0` (`.apk` + `SHA256SUMS`) | Free local DNS gambling-site blocker for Android 7.0+ (`PolyForm Noncommercial 1.0.0`). | [GitHub Releases](https://github.com/gouveatech/liberta/releases/tag/v1.0.0) · [Official page](https://gouveatech.dev.br/liberta/) |
+| Application | Published Versions &amp; Details | Access |
+|---|---|---|
+| **GouveaTech QR Studio (Free)** | Windows `1.0.2` (`.exe`) · Android `1.0.1` (`.apk`) — Create, read, and export QR Codes locally in PNG without registration (`v1.0.0` release, SHA-256 verified). | [Downloads Catalog](https://github.com/angelogouvea-lab/gouveatech-downloads) · [Product page](https://gouveatech.dev.br/qr-studio/) |
+| **LIBERTA** | Android `1.0.0` (`.apk` + `SHA256SUMS`) — Free local DNS gambling-site blocker for Android 7.0+ (`PolyForm Noncommercial 1.0.0`). | [GitHub Releases](https://github.com/gouveatech/liberta/releases/tag/v1.0.0) · [Official page](https://gouveatech.dev.br/liberta/) |
 
 ---
 
@@ -109,10 +113,10 @@ GouveaTech selects proven technologies suited to maintainability, operational re
 | Layer | Core Competencies |
 |---|---|
 | **Backend & SaaS Architecture** | PHP 8, MySQL / MariaDB, multi-tenant isolation, REST APIs, webhook processing |
-| **Web Frontend** | TypeScript, Next.js, React, semantic HTML & CSS |
+| **Web Frontend** | TypeScript, Next.js, React, semantic HTML &amp; CSS |
 | **Engineering, Security & Desktop** | Python 3, PySide6, SQLite, static analysis, deterministic CLI tooling |
 | **Mobile** | Kotlin, Android SDK, local network/DNS filtering |
-| **Operations & Quality** | Linux, Apache, GitHub Actions CI, automated test suites, Git authorship & code auditing |
+| **Operations & Quality** | Linux, Apache, GitHub Actions CI, automated test suites, Git authorship &amp; code auditing |
 
 ---
 
