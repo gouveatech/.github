@@ -1,64 +1,124 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gouveatech/.github/main/profile/assets/gt-logo-horizontal-negative.png">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gouveatech/.github/main/profile/assets/gt-logo-horizontal-primary.png">
-    <img alt="GouveaTech" src="https://raw.githubusercontent.com/gouveatech/.github/main/profile/assets/gt-logo-horizontal-primary.png" width="260">
-  </picture>
+  <img src="https://raw.githubusercontent.com/gouveatech/.github/main/profile/assets/gt-org-banner.png" alt="GouveaTech — Software Development, SaaS &amp; AI Automation" width="100%">
 </p>
 
 <p align="center">
-  <strong>Software Development, SaaS &amp; Applied Engineering</strong><br>
-  Indaiatuba, SP · Brazil · <a href="https://gouveatech.dev.br">gouveatech.dev.br</a>
-</p>
-
-<p align="center">
-  <strong>English</strong> | <a href="https://github.com/gouveatech/.github/blob/main/profile/README.pt-BR.md">Português (Brasil)</a>
+  <strong>English</strong> &nbsp;·&nbsp; <a href="https://github.com/gouveatech/.github/blob/main/profile/README.pt-BR.md">Português (Brasil)</a>
+  &nbsp;|&nbsp;
+  <a href="https://gouveatech.dev.br/">Website</a> &nbsp;·&nbsp;
+  <a href="https://gouveatech.dev.br/portfolio/">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://github.com/angelogouvea-lab/gouveatech-downloads">Downloads</a> &nbsp;·&nbsp;
+  <a href="mailto:contato@gouveatech.dev.br">Contact</a>
 </p>
 
 ---
 
-**GouveaTech** is a Brazilian software engineering company. Our principle is straightforward: good software starts by understanding the problem, the operation, and the people involved before choosing tools.
+## Institutional Identity
 
-We build proprietary SaaS products, design custom web and operational systems, automate workflows with human-supervised AI, and maintain open-source engineering and security tools.
+**GouveaTech** is a Brazilian software engineering company based in **Indaiatuba, São Paulo, Brazil**. We design and build proprietary SaaS platforms, custom business software, process automation, and deterministic engineering and security tools.
 
-## What we do
+Our work starts by understanding the problem, the real operation, and the people involved before selecting technology.
 
-| Area | Focus |
+- **Official website:** [gouveatech.dev.br](https://gouveatech.dev.br/)
+- **Headquarters:** Indaiatuba, São Paulo, Brazil
+
+---
+
+## What We Build
+
+| Capability | Scope |
 |---|---|
-| **Software & SaaS Products** | Proprietary SaaS platforms in production, including [KAFLOW](https://kaflowsystem.com.br) (management for dental prosthetics laboratories) and [GT Agency](https://gtagency.com.br) (operations, CRM, content, and finance for digital agencies). |
-| **Custom Systems** | Web applications, portals, and administrative platforms tailored to real operational routines. |
-| **Engineering & Automation** | System integrations, API pipelines, deterministic security tooling, offline source auditing, and applied AI workflows under human oversight. |
-| **Public Utility & Desktop Apps** | Privacy-first Android and Windows software, such as [LIBERTA](https://gouveatech.dev.br/liberta/) and [GouveaTech QR Studio](https://gouveatech.dev.br/qr-studio/). |
+| **Software Development** | Custom web, administrative, and operational systems designed around real business routines. |
+| **SaaS Platforms** | Proprietary multi-tenant platforms built, operated, and evolved in production. |
+| **Web & Mobile Applications** | Responsive web portals alongside native Android and Windows desktop utilities. |
+| **Process Automation** | API integrations, background workers, and reliable data flows that reduce manual work. |
+| **Applied Artificial Intelligence** | AI-assisted document, audio, and workflow tooling operated with human oversight. |
+| **Security & Engineering Tools** | Deterministic offline auditors, local-first security frameworks, and CI/CD quality checks. |
 
-## Public & Open Source Projects
+---
 
-| Project | Stack | Purpose | Links |
+## Public Projects
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/gouveatech/liberta">
+        <img src="https://raw.githubusercontent.com/gouveatech/.github/main/profile/assets/card-liberta.png" alt="LIBERTA" width="100%">
+      </a>
+      <br><br>
+      <strong><a href="https://github.com/gouveatech/liberta">LIBERTA</a></strong><br>
+      Free, ad-free Android app that applies a voluntary local DNS barrier against gambling websites directly on the device, with no account or tracking.<br><br>
+      <code>Kotlin</code> · <code>Android 7.0+</code> · <code>v1.0.0</code><br>
+      License: PolyForm Noncommercial 1.0.0<br>
+      <a href="https://github.com/gouveatech/liberta">Repository</a> · <a href="https://gouveatech.dev.br/liberta/">Official page</a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/gouveatech/gouveatech-code-audit">
+        <img src="https://raw.githubusercontent.com/gouveatech/.github/main/profile/assets/card-code-audit.png" alt="GouveaTech Code Audit" width="100%">
+      </a>
+      <br><br>
+      <strong><a href="https://github.com/gouveatech/gouveatech-code-audit">GouveaTech Code Audit</a></strong><br>
+      Offline source-code and Git metadata auditor for invisible Unicode characters, bidirectional controls (Trojan Source), homoglyphs, and AI text artifacts.<br><br>
+      <code>Python 3.9–3.14</code> · <code>Zero deps</code> · <code>v1.1.0</code><br>
+      License: MIT · GitHub Actions CI<br>
+      <a href="https://github.com/gouveatech/gouveatech-code-audit">Repository</a> · <a href="https://github.com/gouveatech/gouveatech-code-audit/releases/latest">Latest release</a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/gouveatech/gouveatech-security-framework">
+        <img src="https://raw.githubusercontent.com/gouveatech/.github/main/profile/assets/card-security-framework.png" alt="GouveaTech Security Framework" width="100%">
+      </a>
+      <br><br>
+      <strong><a href="https://github.com/gouveatech/gouveatech-security-framework">GouveaTech Security Framework</a></strong><br>
+      Local-first deterministic security review framework (GTSF) for authorized testing, static analysis, isolated sandboxes, and CI/CD integration.<br><br>
+      <code>Python 3.11+</code> · <code>Local-first</code> · <code>v0.2.0</code><br>
+      License: MIT · GitHub Actions CI<br>
+      <a href="https://github.com/gouveatech/gouveatech-security-framework">Repository</a> · <a href="https://github.com/gouveatech/gouveatech-security-framework/releases/latest">Latest release</a>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Commercial Products
+
+> The solutions below are **proprietary commercial products** maintained in private repositories. Source code is not published on GitHub.
+
+| Product | Category | Summary | Official Link |
 |---|---|---|---|
-| **[GouveaTech Security Framework (GTSF)](https://github.com/gouveatech/gouveatech-security-framework)** | Python · MIT | Local-first deterministic security review, static analysis, isolated lab runner, and CI/CD integration compatible with AI agents. | [Repository](https://github.com/gouveatech/gouveatech-security-framework) · [Release v0.2.0](https://github.com/gouveatech/gouveatech-security-framework/releases/latest) |
-| **[GouveaTech Code Audit](https://github.com/gouveatech/gouveatech-code-audit)** | Python · MIT | Zero-dependency offline auditor for invisible Unicode characters, bidirectional controls (Trojan Source), homoglyphs, AI text residue, and Git commit metadata (`git-meta`). | [Repository](https://github.com/gouveatech/gouveatech-code-audit) · [Release v1.1.0](https://github.com/gouveatech/gouveatech-code-audit/releases/latest) |
-| **[LIBERTA](https://github.com/gouveatech/liberta)** | Kotlin · Android | Free, ad-free Android app for voluntary local DNS blocking of gambling sites, built with strict privacy on-device. | [Repository](https://github.com/gouveatech/liberta) · [Official page](https://gouveatech.dev.br/liberta/) |
-| **[Free Applications & QR Studio](https://gouveatech.dev.br/aplicativos/)** | Windows · Android | Official public distribution of GouveaTech free desktop and mobile tools. | [Downloads page](https://gouveatech.dev.br/qr-studio/) |
+| **GT Agency** | SaaS Platform | Multi-tenant management platform for marketing, advertising, and communication agencies — covering CRM, projects, editorial calendar, client approvals, and finance. | [gtagency.com.br](https://gtagency.com.br/) |
+| **KAFLOW** | SaaS Platform | Production, delivery, and financial management platform built specifically for dental prosthetics laboratories. | [kaflowsystem.com.br](https://kaflowsystem.com.br/) |
+| **GouveaTech QR Studio Pro** | Desktop & Mobile (`v2.0.0`) | Commercial Windows & Android QR Code suite (Pix, SEPA, vCard, batch generation, PNG/SVG/PDF export, local library, webcam reader) with perpetual licensing and no subscription. | [gouveatech.dev.br/qr-studio-pro](https://gouveatech.dev.br/qr-studio-pro/) |
 
-```bash
-# Quick check with GouveaTech Code Audit (MIT)
-pipx install git+https://github.com/gouveatech/gouveatech-code-audit@v1.1.0
-gtaudit scan .
-```
+---
 
-## Technology Stack
+## Applications & Downloads
 
-| Layer | Technologies |
+Public installers and official release checksums for GouveaTech free applications are published in the **[GouveaTech Downloads Catalog](https://github.com/angelogouvea-lab/gouveatech-downloads)**:
+
+| Application | Platforms & Published Versions | Notes | Access |
+|---|---|---|---|
+| **GouveaTech QR Studio (Free)** | Windows `1.0.2` (`.exe`) · Android `1.0.1` (`.apk`) | Create, read, and export QR Codes locally in PNG without registration (`v1.0.0` release, SHA-256 verified). | [Downloads Catalog](https://github.com/angelogouvea-lab/gouveatech-downloads) · [Product page](https://gouveatech.dev.br/qr-studio/) |
+| **LIBERTA** | Android `1.0.0` (`.apk` + `SHA256SUMS`) | Free local DNS gambling-site blocker for Android 7.0+ (`PolyForm Noncommercial 1.0.0`). | [GitHub Releases](https://github.com/gouveatech/liberta/releases/tag/v1.0.0) · [Official page](https://gouveatech.dev.br/liberta/) |
+
+---
+
+## Engineering & Technology
+
+GouveaTech selects proven technologies suited to maintainability, operational reliability, and security:
+
+| Layer | Core Competencies |
 |---|---|
-| **Backend & SaaS** | PHP 8, MySQL / MariaDB, REST APIs |
-| **Frontend & Web** | TypeScript, Next.js, React, HTML, CSS |
-| **Engineering, Security & Desktop** | Python 3, PySide6, SQLite |
-| **Mobile** | Kotlin, Android SDK |
-| **Infrastructure & Quality** | Linux, Apache, GitHub Actions, Automated Testing |
+| **Backend & SaaS Architecture** | PHP 8, MySQL / MariaDB, multi-tenant isolation, REST APIs, webhook processing |
+| **Web Frontend** | TypeScript, Next.js, React, semantic HTML & CSS |
+| **Engineering, Security & Desktop** | Python 3, PySide6, SQLite, static analysis, deterministic CLI tooling |
+| **Mobile** | Kotlin, Android SDK, local network/DNS filtering |
+| **Operations & Quality** | Linux, Apache, GitHub Actions CI, automated test suites, Git authorship & code auditing |
 
-## Institutional Links & Contact
+---
 
-- **Website:** [gouveatech.dev.br](https://gouveatech.dev.br)
-- **Portfolio:** [gouveatech.dev.br/portfolio](https://gouveatech.dev.br/portfolio/)
-- **SaaS Products:** [KAFLOW](https://kaflowsystem.com.br) · [GT Agency](https://gtagency.com.br)
-- **Commercial & General Contact:** [contato@gouveatech.dev.br](mailto:contato@gouveatech.dev.br)
-- **Community & Governance:** [Contributing](https://github.com/gouveatech/.github/blob/main/CONTRIBUTING.md) · [Code of Conduct](https://github.com/gouveatech/.github/blob/main/CODE_OF_CONDUCT.md) · [Security Policy](https://github.com/gouveatech/.github/blob/main/SECURITY.md)
+## Contact
+
+- **Website:** [https://gouveatech.dev.br/](https://gouveatech.dev.br/)
+- **Email:** [contato@gouveatech.dev.br](mailto:contato@gouveatech.dev.br)
+- **Location:** Indaiatuba, SP, Brazil
+- **Governance & Policies:** [Contributing](https://github.com/gouveatech/.github/blob/main/CONTRIBUTING.md) · [Code of Conduct](https://github.com/gouveatech/.github/blob/main/CODE_OF_CONDUCT.md) · [Security Policy](https://github.com/gouveatech/.github/blob/main/SECURITY.md)
